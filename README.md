@@ -109,19 +109,6 @@ Every lab, the same boring job: copy each question into Word, paste your code, t
 > The PDF contains no author name and no watermark. It is ready to submit.
 
 ---
-
-## 🤖 Optional: auto-write text answers (experimental)
-
-For algorithm or theory questions, EZ Labs can write a first draft for you using the Claude API.
-
-1. Get an API key from [console.anthropic.com](https://console.anthropic.com).
-2. In VS Code open **Settings** and search for `lab.apiKey`. Paste your key.
-3. Open a text question. If `qN.txt` is empty, the draft is written automatically. Always read and edit it before you submit.
-
-Without a key, everything else still works. You just type the answer yourself.
-
----
-
 ## 📦 Installation
 
 ### Option A: install the `.vsix` (easiest)

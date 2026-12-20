@@ -248,7 +248,7 @@ Plain English and Latin characters work best. Other scripts may show as <code>?<
   <img src="assets/icon.png" width="90" alt="EZ Labs icon"><br>
   <b>Created by Yazdaan Ali Mirza</b><br>
   Computer & Information Systems Engineering, NED University of Engineering and Technology, Karachi<br><br>
-  <a href="https://github.com/YOUR-USERNAME"><img src="https://img.shields.io/badge/GitHub-Yazdaan-Ali2006-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+  <a href="https://github.com/Yazdzan-Ali2006"><img src="https://img.shields.io/badge/GitHub-Yazdaan%20Ali%20Mirza-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
 </p>
 
 ## 📜 License
